@@ -11,8 +11,10 @@ const PORT = process.env.PORT || 3000
 
 // ─── Wallet config ────────────────────────────────────────────────────────────
 // Set SOLANA_WALLET and/or BASE_WALLET in your .env file
-const SOLANA_WALLET = process.env.SOLANA_WALLET
-const BASE_WALLET   = process.env.BASE_WALLET
+const SOLANA_WALLET = (process.env.SOLANA_WALLET || '')
+  .replace('YOUR_SOLANA_WALLET_ADDRESS_HERE', '').trim() || undefined
+const BASE_WALLET = (process.env.BASE_WALLET || '')
+  .replace('YOUR_BASE_WALLET_ADDRESS_HERE', '').trim() || undefined
 
 if (!SOLANA_WALLET && !BASE_WALLET) {
   console.warn('[warn] No SOLANA_WALLET or BASE_WALLET set — payments will fail')
