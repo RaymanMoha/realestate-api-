@@ -1,0 +1,21 @@
+{
+  "name": "realestate-api",
+  "version": "1.0.0",
+  "description": "Real estate listing aggregator — x402 USDC micropayment API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.12.0",
+    "hono": "^4.5.0",
+    "https-proxy-agent": "^7.0.5",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
